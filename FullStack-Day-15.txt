@@ -1,0 +1,50 @@
+Day 15:
+==========
+
+1) Default Arguments
+============================
+Default arguments are parameters that have predefined values in a function definition.
+If the caller does not pass a value, the default value is used automatically.
+
+Why useful?
+Reduces errors
+Makes function calls shorter
+Good for optional parameters
+
+Example:
+def greet(name="User"):
+    print(f"Hello, {name}!")
+
+greet()           # Output: Hello, User!
+greet("Nikhil")   # Output: Hello, Nikhil!
+
+Rules:
+Default parameters must come after non-default parameters.
+def wrong(a=10, b):  # ❌ Not allowed
+    pass
+
+
+2) Variable-Length Arguments
+==================================
+Used when you don’t know how many arguments will be passed.
+
+
+*a) args (Non-keyword variable arguments)
+================================================
+Collects extra positional arguments into a tuple.
+
+def add(*nums):
+    print(sum(nums))
+
+add(10, 20, 30)   # 60
+
+
+**b) kwargs (Keyword variable arguments)
+================================================
+Collects extra keyword arguments into a dictionary.
+
+def info(**data):
+    print(data)
+
+info(name="Nikhil", age=22)
+# {'name': 'Nikhil', 'age': 22}
